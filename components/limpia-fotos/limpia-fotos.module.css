@@ -1,12 +1,18 @@
 .page {
-  --accent: #009ead;
-  --accent-soft: rgba(0, 158, 173, 0.12);
+  --accent: #2b4bff;
+  --accent-soft: rgba(43, 75, 255, 0.1);
+  --button: #2b4bff;
 
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   color: var(--fg-color);
   background: var(--bg-color);
+}
+
+:global(.dark-mode) .page {
+  --accent: #9aa9ff;
+  --accent-soft: rgba(154, 169, 255, 0.14);
 }
 
 .header {
@@ -126,7 +132,7 @@
   border-radius: 999px;
   font-weight: 600;
   color: #fff;
-  background: var(--accent);
+  background: var(--button);
 }
 
 .button:hover {

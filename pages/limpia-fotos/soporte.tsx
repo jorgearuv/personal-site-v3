@@ -3,6 +3,7 @@ import Link from 'next/link'
 import {
   appName,
   basePath,
+  formerAppName,
   supportEmail,
   supportMailto
 } from '@/components/limpia-fotos/app-info'
@@ -13,7 +14,7 @@ export default function LimpiaFotosSupportPage() {
   return (
     <AppPageLayout
       title={`Soporte · ${appName}`}
-      description={`Ayuda y contacto para ${appName}.`}
+      description={`Ayuda y contacto para ${appName}, antes ${formerAppName}.`}
       path={`${basePath}/soporte`}
     >
       <h1>Soporte</h1>
@@ -40,6 +41,15 @@ export default function LimpiaFotosSupportPage() {
       <h2>Preguntas frecuentes</h2>
       <div className={styles.faq}>
         <details>
+          <summary>¿Qué pasó con {formerAppName}?</summary>
+          <p>
+            Ahora se llama {appName}. Es la misma app con otro nombre y otro
+            diseño. Llega como una actualización normal, sin descargar nada
+            aparte.
+          </p>
+        </details>
+
+        <details>
           <summary>¿Cómo recupero una foto que borré por error?</summary>
           <p>
             Todo lo que borras con {appName} va a la papelera de Fotos y se
@@ -58,9 +68,19 @@ export default function LimpiaFotosSupportPage() {
         </details>
 
         <details>
+          <summary>Taché una foto por error, ¿ya se borró?</summary>
+          <p>
+            No. Al tacharla solo queda marcada. Toca la flecha de{' '}
+            <strong>Deshacer</strong> para regresar a la anterior. Se borra
+            hasta que tocas <strong>Borrar</strong> y confirmas en el aviso de
+            iOS.
+          </p>
+        </details>
+
+        <details>
           <summary>¿Mis fotos salen de mi teléfono?</summary>
           <p>
-            No. {appName} analiza tu galería directamente en tu iPhone. No hay
+            No. {appName} revisa tu galería directamente en tu iPhone. No hay
             cuentas ni servidores, y la app no envía tus fotos ni ningún otro
             dato a ninguna parte.
           </p>
@@ -77,12 +97,18 @@ export default function LimpiaFotosSupportPage() {
 
         <details>
           <summary>No aparecen todas mis fotos</summary>
-          <p>
-            Probablemente le diste acceso solo a algunas fotos. Para que{' '}
-            {appName} revise toda tu galería, ve a{' '}
-            <strong>Ajustes → Apps → {appName} → Fotos</strong> y elige{' '}
-            <strong>Acceso completo</strong>.
-          </p>
+          <p>Hay dos razones comunes:</p>
+          <ul>
+            <li>
+              <strong>Le diste acceso solo a algunas fotos.</strong> Ve a{' '}
+              <strong>Ajustes → Apps → {appName} → Fotos</strong> y elige{' '}
+              <strong>Acceso completo</strong>.
+            </li>
+            <li>
+              <strong>Ya las habías conservado.</strong> Lo que conservas no
+              vuelve a aparecer. Más abajo explico cómo volver a verlo.
+            </li>
+          </ul>
         </details>
 
         <details>
@@ -90,9 +116,9 @@ export default function LimpiaFotosSupportPage() {
             ¿Cómo sabe la app qué es un meme o una foto recibida?
           </summary>
           <p>
-            Busca imágenes que no tomó tu cámara: las que llegan por WhatsApp o
-            se descargan casi nunca traen ubicación y suelen tener menor
-            resolución. Puede equivocarse con algunas fotos, por eso nada se
+            Busca imágenes que no parecen tomadas con una cámara. Las que llegan
+            por WhatsApp o se descargan casi nunca traen la ubicación ni la
+            marca de la cámara. Puede equivocarse con algunas, por eso nada se
             borra sin que tú lo decidas.
           </p>
         </details>
@@ -100,8 +126,11 @@ export default function LimpiaFotosSupportPage() {
         <details>
           <summary>Conservé una foto por error, ¿cómo la vuelvo a ver?</summary>
           <p>
-            En la pantalla principal toca el menú <strong>⋯</strong> y elige{' '}
-            <strong>Volver a mostrar las que conservé</strong>.
+            Si acabas de conservarla, toca la flecha de{' '}
+            <strong>Deshacer</strong>. Si ya saliste, baja hasta el final de la
+            pantalla de inicio y toca <strong>Revisar todo otra vez</strong>.
+            Volverás a ver todo lo que habías conservado, no solo esa foto. No
+            se borra nada.
           </p>
         </details>
 

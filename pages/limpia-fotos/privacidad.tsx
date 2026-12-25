@@ -3,6 +3,7 @@ import Link from 'next/link'
 import {
   appName,
   basePath,
+  formerAppName,
   supportEmail,
   supportMailto
 } from '@/components/limpia-fotos/app-info'
@@ -10,7 +11,8 @@ import { AppPageLayout } from '@/components/limpia-fotos/AppPageLayout'
 import styles from '@/components/limpia-fotos/limpia-fotos.module.css'
 import * as config from '@/lib/config'
 
-const lastUpdated = '13 de octubre de 2026'
+// Pon la fecha del día en que se publique.
+const lastUpdated = '25 de diciembre de 2026'
 
 export default function LimpiaFotosPrivacyPage() {
   return (
@@ -31,8 +33,9 @@ export default function LimpiaFotosPrivacyPage() {
       </div>
 
       <p>
-        Esta política explica cómo la app {appName} (“la app”), desarrollada por{' '}
-        {config.author}, trata tu información.
+        Esta política explica cómo la app {appName} (“la app”), antes llamada{' '}
+        {formerAppName} y desarrollada por {config.author}, trata tu
+        información.
       </p>
 
       <h2>Información que recopilamos</h2>
@@ -56,9 +59,9 @@ export default function LimpiaFotosPrivacyPage() {
           30 días en “Eliminados recientemente”.
         </li>
         <li>
-          Si tus fotos están guardadas en iCloud, iOS puede descargarlas desde
-          iCloud para mostrártelas. Esa conexión ocurre entre tu iPhone y Apple,
-          según la política de privacidad de Apple.
+          Si tus fotos o videos están guardados en iCloud, iOS puede
+          descargarlos desde iCloud para mostrártelos. Esa conexión ocurre entre
+          tu iPhone y Apple, según la política de privacidad de Apple.
         </li>
         <li>
           Puedes cambiar o retirar el permiso en cualquier momento en Ajustes →
@@ -70,8 +73,9 @@ export default function LimpiaFotosPrivacyPage() {
       <p>
         Para funcionar, la app guarda solo en tu iPhone: la lista de fotos que
         decidiste conservar (para no volver a mostrártelas) y el total de
-        espacio que has liberado. Esta información no sale de tu dispositivo y
-        se elimina al borrar la app.
+        espacio que has liberado. La app no envía esta información a ninguna
+        parte, y se elimina de tu iPhone al borrar la app. Si haces copias de
+        seguridad de tu iPhone, Apple puede incluirla en ellas.
       </p>
 
       <h2>Compras</h2>

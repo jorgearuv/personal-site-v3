@@ -1,4 +1,5 @@
-export const appName = 'Limpia Fotos'
+export const appName = 'Borrón'
+export const formerAppName = 'Limpia Fotos'
 export const supportEmail = 'soporte@jorgearuv.dev'
 export const basePath = '/limpia-fotos'
 
