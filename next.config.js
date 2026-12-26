@@ -8,6 +8,18 @@ const withBundleAnalyzer = bundleAnalyzer({
 
 export default withBundleAnalyzer({
   staticPageGenerationTimeout: 300,
+
+  // The app and the App Store still link to the addresses of the former name.
+  async redirects() {
+    return [
+      {
+        source: '/limpia-fotos/:path*',
+        destination: '/borron/:path*',
+        permanent: true
+      }
+    ]
+  },
+
   images: {
     remotePatterns: [
       {

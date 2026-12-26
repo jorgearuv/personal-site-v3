@@ -6,9 +6,10 @@ import { getSiteMap } from '@/lib/get-site-map'
 
 // Pages that live in the codebase instead of Notion.
 const staticPaths = [
-  'limpia-fotos',
-  'limpia-fotos/soporte',
-  'limpia-fotos/privacidad'
+  'productos',
+  'borron',
+  'borron/soporte',
+  'borron/privacidad'
 ]
 
 export const getServerSideProps: GetServerSideProps = async ({ req, res }) => {

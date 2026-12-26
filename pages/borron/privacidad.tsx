@@ -6,15 +6,15 @@ import {
   formerAppName,
   supportEmail,
   supportMailto
-} from '@/components/limpia-fotos/app-info'
-import { AppPageLayout } from '@/components/limpia-fotos/AppPageLayout'
-import styles from '@/components/limpia-fotos/limpia-fotos.module.css'
+} from '@/components/borron/app-info'
+import { AppPageLayout } from '@/components/borron/AppPageLayout'
+import styles from '@/components/borron/borron.module.css'
 import * as config from '@/lib/config'
 
 // Pon la fecha del día en que se publique.
 const lastUpdated = '25 de diciembre de 2026'
 
-export default function LimpiaFotosPrivacyPage() {
+export default function BorronPrivacyPage() {
   return (
     <AppPageLayout
       title={`Política de privacidad · ${appName}`}
@@ -36,6 +36,13 @@ export default function LimpiaFotosPrivacyPage() {
         Esta política explica cómo la app {appName} (“la app”), antes llamada{' '}
         {formerAppName} y desarrollada por {config.author}, trata tu
         información.
+      </p>
+
+      <h2>Responsable y contacto</h2>
+      <p>
+        El responsable de la app es {config.author}, desarrollador independiente
+        en México. Para cualquier duda de privacidad, escribe a{' '}
+        <a href={supportMailto}>{supportEmail}</a>.
       </p>
 
       <h2>Información que recopilamos</h2>
@@ -76,6 +83,34 @@ export default function LimpiaFotosPrivacyPage() {
         espacio que has liberado. La app no envía esta información a ninguna
         parte, y se elimina de tu iPhone al borrar la app. Si haces copias de
         seguridad de tu iPhone, Apple puede incluirla en ellas.
+      </p>
+
+      <h2>Con quién compartimos datos</h2>
+      <p>
+        Con nadie. La app no envía datos a su desarrollador ni a terceros, y no
+        los vende.
+      </p>
+
+      <h2>Cómo se protege tu información</h2>
+      <p>
+        Tus fotos se quedan en la app Fotos y lo poco que guarda {appName} vive
+        en el espacio privado que iOS da a cada app. Como nada se envía a un
+        servidor, no existe una copia tuya fuera de tu iPhone y de los respaldos
+        que hagas con Apple.
+      </p>
+
+      <h2>Cuánto se conserva y cómo borrarlo</h2>
+      <p>
+        La lista de fotos conservadas y el total liberado se quedan en tu iPhone
+        mientras tengas la app. Puedes borrar la lista desde la app, o eliminar
+        todo al desinstalarla. No hay cuentas ni datos en servidores que
+        solicitar o borrar.
+      </p>
+
+      <h2>Si escribes a soporte</h2>
+      <p>
+        Recibo tu correo y lo que decidas contarme, y lo uso solo para
+        responderte. Puedes pedirme que borre la conversación.
       </p>
 
       <h2>Compras</h2>

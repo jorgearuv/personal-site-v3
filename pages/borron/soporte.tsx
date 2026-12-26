@@ -4,13 +4,14 @@ import {
   appName,
   basePath,
   formerAppName,
+  isRenameLive,
   supportEmail,
   supportMailto
-} from '@/components/limpia-fotos/app-info'
-import { AppPageLayout } from '@/components/limpia-fotos/AppPageLayout'
-import styles from '@/components/limpia-fotos/limpia-fotos.module.css'
+} from '@/components/borron/app-info'
+import { AppPageLayout } from '@/components/borron/AppPageLayout'
+import styles from '@/components/borron/borron.module.css'
 
-export default function LimpiaFotosSupportPage() {
+export default function BorronSupportPage() {
   return (
     <AppPageLayout
       title={`Soporte · ${appName}`}
@@ -47,6 +48,12 @@ export default function LimpiaFotosSupportPage() {
             diseño. Llega como una actualización normal, sin descargar nada
             aparte.
           </p>
+          {!isRenameLive && (
+            <p>
+              La actualización todavía no sale. Mientras tanto, en tu iPhone y
+              en Ajustes la app se sigue llamando {formerAppName}.
+            </p>
+          )}
         </details>
 
         <details>
@@ -132,6 +139,13 @@ export default function LimpiaFotosSupportPage() {
             Volverás a ver todo lo que habías conservado, no solo esa foto. No
             se borra nada.
           </p>
+          {!isRenameLive && (
+            <p>
+              Si tu app todavía se llama {formerAppName}, toca el menú{' '}
+              <strong>⋯</strong> del inicio y elige{' '}
+              <strong>Volver a mostrar las que conservé</strong>.
+            </p>
+          )}
         </details>
 
         <details>

@@ -1,0 +1,123 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: var(--fg-color);
+  background: var(--bg-color);
+}
+
+.header,
+.main {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 20px;
+}
+
+.header a {
+  font-weight: 600;
+}
+
+.main {
+  flex: 1;
+  padding-bottom: 48px;
+  line-height: 1.65;
+}
+
+.main h1 {
+  font-size: 2.25em;
+  line-height: 1.2;
+  margin: 0.6em 0 0.3em;
+}
+
+.intro {
+  max-width: 38em;
+  font-size: 1.1em;
+}
+
+.product {
+  margin-top: 28px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--bg-color-1);
+}
+
+.cover {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.borronCover {
+  display: flex;
+  justify-content: center;
+  gap: 5%;
+  aspect-ratio: 2 / 1;
+  padding: 6% 8% 0;
+  overflow: hidden;
+  background: #2b4bff;
+}
+
+.borronCover img {
+  width: 27%;
+  height: max-content;
+  border-radius: 16px;
+}
+
+.body {
+  padding: 22px 24px 26px;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.title img {
+  border-radius: 11px;
+}
+
+.title h2 {
+  margin: 0;
+  font-size: 1.5em;
+}
+
+.status {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  border: 1px solid var(--fg-color-2);
+}
+
+.body p {
+  margin: 12px 0 0;
+}
+
+.muted {
+  font-size: 0.95em;
+  color: var(--fg-color-3);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.links a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 520px) {
+  .main h1 {
+    font-size: 1.9em;
+  }
+
+  .borronCover img {
+    border-radius: 10px;
+  }
+}

@@ -6,7 +6,7 @@ import { PageHead } from '@/components/PageHead'
 import * as config from '@/lib/config'
 
 import { appName, basePath } from './app-info'
-import styles from './limpia-fotos.module.css'
+import styles from './borron.module.css'
 
 const site = {
   name: config.name,
@@ -66,7 +66,13 @@ export function AppPageLayout({
         <main className={styles.main}>{children}</main>
 
         <p className={styles.byline}>
-          Una app de <Link href='/'>{config.author}</Link> · Hecha en México 🇲🇽
+          Una app de <Link href='/'>{config.author}</Link> ·{' '}
+          <Link href='/productos'>Más productos</Link> · Hecha en México 🇲🇽
+        </p>
+
+        <p className={styles.legal}>
+          Apple, iPhone, iCloud y App Store son marcas de Apple Inc.,
+          registradas en Estados Unidos y en otros países.
         </p>
 
         <Footer />
