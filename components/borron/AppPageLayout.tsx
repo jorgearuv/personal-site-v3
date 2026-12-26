@@ -1,4 +1,5 @@
 import type * as React from 'react'
+import { Bagel_Fat_One } from 'next/font/google'
 import Link from 'next/link'
 
 import { Footer } from '@/components/Footer'
@@ -7,6 +8,12 @@ import * as config from '@/lib/config'
 
 import { appName, basePath } from './app-info'
 import styles from './borron.module.css'
+
+const stickerFont = Bagel_Fat_One({
+  weight: '400',
+  subsets: ['latin'],
+  variable: '--font-sticker'
+})
 
 const site = {
   name: config.name,
@@ -43,7 +50,7 @@ export function AppPageLayout({
         image={`https://${config.domain}${basePath}/icon.png`}
       />
 
-      <div className={styles.page}>
+      <div className={`${styles.page} ${stickerFont.variable}`}>
         <header className={styles.header}>
           <Link href={basePath} className={styles.brand}>
             <img src={`${basePath}/icon.png`} alt='' width={28} height={28} />

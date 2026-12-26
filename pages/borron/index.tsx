@@ -19,8 +19,8 @@ const screens = [
     alt: 'Inicio de Borrón con el espacio que puedes recuperar y las categorías: memes, capturas y videos'
   },
   {
-    file: 'tachar.jpg',
-    alt: 'Un meme tachado con marcador azul al deslizarlo a la izquierda'
+    file: 'bye.jpg',
+    alt: 'Un meme con la calcomanía ¡Bye! al deslizarlo a la izquierda'
   },
   {
     file: 'videos.jpg',
@@ -30,16 +30,16 @@ const screens = [
 
 const steps = [
   {
-    title: '1. Lo que sobra se tacha',
-    text: 'Desliza la foto a la izquierda y verás cómo se tacha con marcador. Todavía no se borra nada, solo queda marcada.',
-    file: 'tachar.jpg',
-    alt: 'Un meme de buenos días tachado con marcador azul'
+    title: '1. Dile bye a lo que sobra',
+    text: 'Desliza la foto a la izquierda y le cae la calcomanía de ¡Bye! Todavía no se borra nada, solo queda marcada.',
+    file: 'bye.jpg',
+    alt: 'Un meme de buenos días con la calcomanía ¡Bye!'
   },
   {
     title: '2. Lo bueno se queda',
     text: 'Desliza a la derecha para conservarla. La app la recuerda y no te la vuelve a preguntar. Si te equivocas, toca Deshacer.',
     file: 'conservar.jpg',
-    alt: 'Un meme de un gato encerrado en un círculo negro porque se queda'
+    alt: 'Un meme de un gato con la calcomanía Se queda'
   },
   {
     title: '3. Borras todo junto',
@@ -72,7 +72,7 @@ export default function BorronPage() {
   return (
     <AppPageLayout
       title={`${appName} · Limpia las fotos de tu iPhone`}
-      description='Tacha memes, capturas y videos pesados con un dedo y recupera espacio. Todo se revisa en tu iPhone.'
+      description='Dile bye a memes, capturas y videos pesados con un dedo y recupera espacio. Todo se revisa en tu iPhone.'
       path={basePath}
     >
       <section className={styles.hero}>
@@ -84,8 +84,8 @@ export default function BorronPage() {
         />
         <h1>Borrón y cuenta nueva</h1>
         <p className={styles.tagline}>
-          Tacha los memes, las capturas y los videos que llenan tu iPhone. Tú
-          decides con un dedo qué se va y qué se queda.
+          Dile bye a los memes, las capturas y los videos que llenan tu iPhone.
+          Tú decides con un dedo qué se va y qué se queda.
         </p>
 
         {appStoreUrl ? (

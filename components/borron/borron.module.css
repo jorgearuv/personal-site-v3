@@ -1,7 +1,11 @@
 .page {
-  --accent: #2b4bff;
-  --accent-soft: rgba(43, 75, 255, 0.1);
-  --button: #2b4bff;
+  --ink: #1c1024;
+  --pink: #ffc4e6;
+  --purple: #5b35e8;
+  --lime: #c6f24e;
+  --yellow: #ffd84a;
+  --orange: #ff7a4d;
+  --accent: var(--purple);
 
   min-height: 100vh;
   display: flex;
@@ -11,8 +15,7 @@
 }
 
 :global(.dark-mode) .page {
-  --accent: #9aa9ff;
-  --accent-soft: rgba(154, 169, 255, 0.14);
+  --accent: var(--lime);
 }
 
 .header {
@@ -67,14 +70,22 @@
   line-height: 1.65;
 }
 
+.brand span,
+.main h1,
+.main h2,
+.main h3 {
+  font-family: var(--font-sticker), system-ui, sans-serif;
+  font-weight: 400;
+}
+
 .main h1 {
-  font-size: 2.25em;
-  line-height: 1.2;
+  font-size: 2.6em;
+  line-height: 1.1;
   margin: 0.4em 0 0.3em;
 }
 
 .main h2 {
-  font-size: 1.4em;
+  font-size: 1.7em;
   margin: 2em 0 0.5em;
 }
 
@@ -108,12 +119,18 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding: 24px 0 8px;
+  padding: 40px 24px;
+  border-radius: 34px;
+  color: var(--ink);
+  background: var(--pink);
+}
+
+.main .hero p {
+  color: var(--ink) !important;
 }
 
 .hero img {
-  border-radius: 26px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border-radius: 27px;
 }
 
 .tagline {
@@ -132,7 +149,7 @@
   border-radius: 999px;
   font-weight: 600;
   color: #fff;
-  background: var(--button);
+  background: var(--purple);
 }
 
 .button:hover {
@@ -154,9 +171,26 @@
 }
 
 .card {
-  padding: 18px;
-  border-radius: 14px;
-  background: var(--bg-color-1);
+  padding: 22px;
+  border-radius: 30px;
+  background: var(--yellow);
+}
+
+.card:nth-child(2) {
+  background: var(--lime);
+}
+
+.card:nth-child(3) {
+  background: var(--orange);
+}
+
+.card:nth-child(4) {
+  background: var(--pink);
+}
+
+.main .card h3,
+.main .card p {
+  color: var(--ink);
 }
 
 .card h3 {
@@ -165,14 +199,21 @@
 
 .card p {
   margin: 0;
-  color: var(--fg-color-3);
 }
 
 .callout {
   margin: 20px 0;
-  padding: 16px 18px;
-  border-radius: 14px;
-  background: var(--accent-soft);
+  padding: 22px;
+  border-radius: 30px;
+  background: var(--purple);
+}
+
+.main .callout p {
+  color: #fff;
+}
+
+.main .callout a {
+  color: var(--lime);
 }
 
 .callout p {

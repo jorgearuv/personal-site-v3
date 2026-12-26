@@ -75,12 +75,11 @@ export default function BorronSupportPage() {
         </details>
 
         <details>
-          <summary>Taché una foto por error, ¿ya se borró?</summary>
+          <summary>Le dije bye a una foto por error, ¿ya se borró?</summary>
           <p>
-            No. Al tacharla solo queda marcada. Toca la flecha de{' '}
-            <strong>Deshacer</strong> para regresar a la anterior. Se borra
-            hasta que tocas <strong>Borrar</strong> y confirmas en el aviso de
-            iOS.
+            No. Solo queda marcada. Toca la flecha de <strong>Deshacer</strong>{' '}
+            para regresar a la anterior. Se borra hasta que tocas{' '}
+            <strong>Borrar</strong> y confirmas en el aviso de iOS.
           </p>
         </details>
 
