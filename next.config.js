@@ -21,6 +21,11 @@ export default withBundleAnalyzer({
         source: '/productos',
         destination: '/products',
         permanent: true
+      },
+      {
+        source: '/projects',
+        destination: '/work',
+        permanent: true
       }
     ]
   },

@@ -9,16 +9,17 @@ export default siteConfig({
   rootNotionSpaceId: 'b7bfc976-dd87-40af-9497-44867776c104',
 
   // basic site info (required)
-  name: 'Tabs & Spaces',
+  name: 'Jorge Ruvalcaba',
   domain: 'jorgearuv.dev',
   author: 'Jorge Ruvalcaba',
 
   // open graph metadata (optional)
-  description: '@jorgearuv Piece of Internetz',
+  description:
+    'Senior full-stack and AI product engineer. I build web and mobile products, and write about it.',
 
   // social usernames (optional)
   twitter: 'jorgearuv',
-  github: 'jorgeruvalcaba',
+  github: 'jorgearuv',
   linkedin: 'jorge-ruvalcaba',
   bluesky: 'jorgearuv.dev',
 
@@ -56,6 +57,18 @@ export default siteConfig({
     {
       title: 'Products',
       url: '/products'
+    },
+    {
+      title: 'Work',
+      url: '/work'
+    },
+    {
+      title: 'About',
+      url: '/about'
+    },
+    {
+      title: 'Contact',
+      url: '/contact'
     }
   ]
 })
