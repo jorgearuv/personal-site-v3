@@ -2,7 +2,6 @@ import Link from 'next/link'
 
 import {
   appName,
-  appStoreUrl,
   basePath,
   formerAppName,
   isRenameLive,
@@ -11,6 +10,7 @@ import {
 } from '@/components/borron/app-info'
 import { AppPageLayout } from '@/components/borron/AppPageLayout'
 import styles from '@/components/borron/borron.module.css'
+import { DownloadBadge } from '@/components/borron/DownloadBadge'
 import * as config from '@/lib/config'
 
 const screens = [
@@ -82,21 +82,14 @@ export default function BorronPage() {
           width={120}
           height={120}
         />
+        <p className={styles.platform}>App para iPhone</p>
         <h1>Borrón y cuenta nueva</h1>
         <p className={styles.tagline}>
           Dile bye a los memes, las capturas y los videos que llenan tu iPhone.
           Tú decides con un dedo qué se va y qué se queda.
         </p>
 
-        {appStoreUrl ? (
-          <a className={styles.button} href={appStoreUrl}>
-            Descárgala gratis en el App Store
-          </a>
-        ) : (
-          <span className={styles.buttonDisabled}>
-            Próximamente en el App Store
-          </span>
-        )}
+        <DownloadBadge />
 
         {!isRenameLive && (
           <p className={styles.note}>
@@ -170,6 +163,11 @@ export default function BorronPage() {
           </Link>
         </p>
       </div>
+
+      <section className={styles.closing}>
+        <h2>Haz espacio en tu iPhone</h2>
+        <DownloadBadge />
+      </section>
 
       <h2>Información de la app</h2>
       <dl className={styles.facts}>

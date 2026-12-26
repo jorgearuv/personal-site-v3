@@ -140,6 +140,58 @@
   margin: 0 auto;
 }
 
+.main .hero .platform {
+  margin: 20px 0 0;
+  padding: 4px 16px;
+  border-radius: 999px;
+  font-weight: 600;
+  color: #fff !important;
+  background: var(--purple);
+}
+
+.download {
+  margin-top: 28px;
+}
+
+.download p {
+  margin: 10px 0 0;
+  text-wrap: balance;
+  font-weight: 600;
+}
+
+.badge {
+  display: inline-block;
+  transition: transform 120ms ease;
+}
+
+.badge:hover {
+  transform: scale(1.04);
+}
+
+.main .badge img {
+  display: block;
+  width: 240px;
+  height: auto;
+  border-radius: 0;
+}
+
+.closing {
+  margin-top: 56px;
+  padding: 36px 24px;
+  border-radius: 34px;
+  text-align: center;
+  background: var(--lime);
+}
+
+.main .closing h2,
+.main .closing p {
+  color: var(--ink);
+}
+
+.main .closing h2 {
+  margin: 0;
+}
+
 .button {
   display: inline-flex;
   align-items: center;
