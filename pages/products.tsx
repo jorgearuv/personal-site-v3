@@ -9,7 +9,7 @@ import {
 } from '@/components/borron/app-info'
 import { Footer } from '@/components/Footer'
 import { PageHead } from '@/components/PageHead'
-import styles from '@/components/productos/productos.module.css'
+import styles from '@/components/products/products.module.css'
 import * as config from '@/lib/config'
 
 const site = {
@@ -20,15 +20,15 @@ const site = {
   description: config.description
 }
 
-export default function ProductosPage() {
+export default function ProductsPage() {
   return (
     <>
       <PageHead
         site={site}
-        title={`Productos · ${config.author}`}
-        description={`Aplicaciones que ${config.author} hace en su tiempo libre para experimentar: ${appName} y Sendavia.`}
-        url={`https://${config.domain}/productos`}
-        image={`https://${config.domain}/productos/sendavia-jamay.jpg`}
+        title={`Products · ${config.author}`}
+        description={`Apps ${config.author} builds in spare time as experiments: ${appName} and Sendavia.`}
+        url={`https://${config.domain}/products`}
+        image={`https://${config.domain}/products/sendavia-jamay.jpg`}
       />
 
       <div className={styles.page}>
@@ -37,18 +37,18 @@ export default function ProductosPage() {
         </header>
 
         <main className={styles.main}>
-          <h1>Productos</h1>
+          <h1>Products</h1>
           <p className={styles.intro}>
-            Estas son aplicaciones que he hecho en mi tiempo libre, como parte
-            de mi experimentación. Me sirven para probar ideas y aprender
-            haciendo, y las comparto por si también te sirven a ti.
+            These are apps I’ve built in my spare time as experiments. They help
+            me try out ideas and learn by doing, and I share them in case
+            they’re useful to you too.
           </p>
 
           <article className={styles.product}>
             <Link
               href={basePath}
               className={styles.borronCover}
-              aria-label={`Conoce ${appName}`}
+              aria-label={`About ${appName}`}
             >
               {['inicio', 'tachar', 'conservar'].map((screen) => (
                 <img
@@ -69,21 +69,22 @@ export default function ProductosPage() {
                   height={48}
                 />
                 <h2>{appName}</h2>
-                <span className={styles.status}>Disponible para iPhone</span>
+                <span className={styles.status}>Available for iPhone</span>
               </div>
               <p>
-                Limpia tu galería con un dedo. Encuentra memes, capturas y
-                videos pesados, y tú decides qué se tacha y qué se queda. Todo
-                se revisa en tu iPhone.
+                Clean up your photo library with one finger. It finds memes,
+                screenshots and large videos, and you decide what gets scribbled
+                out and what stays. Everything happens on your iPhone. The app
+                is in Spanish and available in Mexico.
               </p>
               {!isRenameLive && (
                 <p className={styles.muted}>
-                  En el App Store todavía aparece como {formerAppName}.
+                  It still appears as {formerAppName} on the App Store.
                 </p>
               )}
               <p className={styles.links}>
-                <Link href={basePath}>Conoce {appName}</Link>
-                {appStoreUrl && <a href={appStoreUrl}>Ver en el App Store</a>}
+                <Link href={basePath}>About {appName} (in Spanish)</Link>
+                {appStoreUrl && <a href={appStoreUrl}>View on the App Store</a>}
               </p>
             </div>
           </article>
@@ -91,28 +92,29 @@ export default function ProductosPage() {
           <article className={styles.product}>
             <img
               className={styles.cover}
-              src='/productos/sendavia-jamay.jpg'
-              alt='Ilustración de la parroquia de Jamay con el lema de Sendavia: Jamay, en cada historia'
+              src='/products/sendavia-jamay.jpg'
+              alt='Illustration of the parish church in Jamay, Mexico, with the Sendavia name'
               width={1024}
               height={500}
             />
             <div className={styles.body}>
               <div className={styles.title}>
                 <img
-                  src='/productos/sendavia.png'
+                  src='/products/sendavia.png'
                   alt=''
                   width={48}
                   height={48}
                 />
                 <h2>Sendavia</h2>
                 <span className={styles.status}>
-                  Próximamente para iPhone y Android
+                  Coming soon to iPhone and Android
                 </span>
               </div>
               <p>
-                Una guía para descubrir Jamay, Jalisco, a través de sus lugares
-                y sus historias. Reúne un mapa, una lista de lugares y
-                audioguías en español e inglés que puedes escuchar a tu ritmo.
+                A guide to discovering Jamay, a town in Jalisco, Mexico, through
+                its places and stories. It brings together a map, a list of
+                places and audio guides in English and Spanish that you can
+                listen to at your own pace.
               </p>
             </div>
           </article>

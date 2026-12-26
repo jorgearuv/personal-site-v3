@@ -6,7 +6,7 @@ import { getSiteMap } from '@/lib/get-site-map'
 
 // Pages that live in the codebase instead of Notion.
 const staticPaths = [
-  'productos',
+  'products',
   'borron',
   'borron/soporte',
   'borron/privacidad'

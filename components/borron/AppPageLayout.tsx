@@ -67,7 +67,7 @@ export function AppPageLayout({
 
         <p className={styles.byline}>
           Una app de <Link href='/'>{config.author}</Link> ·{' '}
-          <Link href='/productos'>Más productos</Link> · Hecha en México 🇲🇽
+          <Link href='/products'>Más productos</Link> · Hecha en México 🇲🇽
         </p>
 
         <p className={styles.legal}>

@@ -16,6 +16,11 @@ export default withBundleAnalyzer({
         source: '/limpia-fotos/:path*',
         destination: '/borron/:path*',
         permanent: true
+      },
+      {
+        source: '/productos',
+        destination: '/products',
+        permanent: true
       }
     ]
   },

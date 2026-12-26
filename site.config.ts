@@ -54,8 +54,8 @@ export default siteConfig({
   navigationStyle: 'custom',
   navigationLinks: [
     {
-      title: 'Productos',
-      url: '/productos'
+      title: 'Products',
+      url: '/products'
     }
   ]
 })
