@@ -53,6 +53,27 @@
   gap: 0.5rem;
 }
 
+@media only screen and (max-width: 640px) {
+  .notion-nav-header-rhs {
+    gap: 0;
+  }
+
+  .notion-nav-header-rhs .breadcrumb {
+    padding: 12px 7px;
+    font-size: 14px;
+  }
+
+  /* The photo alone links home so that every menu link fits. */
+  .notion-nav-header > .breadcrumbs:first-child .title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
 .notion-gallery-grid {
   grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
   grid-gap: 6vmin;
