@@ -95,8 +95,8 @@ export default function BorronSupportPage() {
         <details>
           <summary>¿Por qué la app pide acceso a mis fotos?</summary>
           <p>
-            Lo necesita para encontrar memes, capturas y videos pesados, y para
-            borrar lo que tú elijas. iOS siempre te pide confirmar antes de
+            Lo necesita para encontrar imágenes, capturas y videos pesados, y
+            para borrar lo que tú elijas. iOS siempre te pide confirmar antes de
             borrar.
           </p>
         </details>
@@ -118,9 +118,7 @@ export default function BorronSupportPage() {
         </details>
 
         <details>
-          <summary>
-            ¿Cómo sabe la app qué es un meme o una foto recibida?
-          </summary>
+          <summary>¿Cómo sabe la app qué imágenes son recibidas?</summary>
           <p>
             Busca imágenes que no parecen tomadas con una cámara. Las que llegan
             por WhatsApp o se descargan casi nunca traen la ubicación ni la

@@ -16,7 +16,7 @@ import * as config from '@/lib/config'
 const screens = [
   {
     file: 'inicio.jpg',
-    alt: 'Inicio de Borrón con el espacio que puedes recuperar y las categorías: memes, capturas y videos'
+    alt: 'Inicio de Borrón con el espacio que puedes recuperar y las categorías: imágenes, capturas y videos'
   },
   {
     file: 'bye.jpg',
@@ -51,7 +51,7 @@ const steps = [
 
 const finds = [
   {
-    title: 'Memes y fotos recibidas',
+    title: 'Imágenes recibidas',
     text: 'Lo que llegó por WhatsApp, redes o descargas y ya cumplió.'
   },
   {
