@@ -12,13 +12,17 @@ import styles from '@/components/borron/borron.module.css'
 import * as config from '@/lib/config'
 
 // Pon la fecha del día en que se publique.
-const lastUpdated = '25 de diciembre de 2026'
+const lastUpdated = '26 de diciembre de 2026'
+
+const privacyMailto = `mailto:${supportEmail}?subject=${encodeURIComponent(
+  `Privacidad ${appName}`
+)}`
 
 export default function BorronPrivacyPage() {
   return (
     <AppPageLayout
       title={`Política de privacidad · ${appName}`}
-      description={`Cómo ${appName} trata tu información: no recopila ningún dato.`}
+      description={`Cómo ${appName} trata tu información: tus fotos no salen de tu iPhone y compartir errores y datos de uso es opcional.`}
       path={`${basePath}/privacidad`}
     >
       <h1>Política de privacidad</h1>
@@ -26,31 +30,103 @@ export default function BorronPrivacyPage() {
 
       <div className={styles.callout}>
         <p>
-          <strong>En resumen:</strong> {appName} no recopila, guarda en
-          servidores ni comparte ningún dato personal. Tus fotos nunca salen de
-          tu iPhone por causa de la app.
+          <strong>En resumen:</strong> Tus fotos nunca salen de tu iPhone por
+          causa de la app. {appName} solo envía reportes de errores y datos de
+          uso si tú aceptas, y puedes cambiar de opinión cuando quieras.
         </p>
       </div>
 
       <p>
         Esta política explica cómo la app {appName} (“la app”), antes llamada{' '}
-        {formerAppName} y desarrollada por {config.author}, trata tu
-        información.
-      </p>
-
-      <h2>Responsable y contacto</h2>
-      <p>
-        El responsable de la app es {config.author}, desarrollador independiente
-        en México. Para cualquier duda de privacidad, escribe a{' '}
-        <a href={supportMailto}>{supportEmail}</a>.
+        {formerAppName} y desarrollada por {config.author}, con domicilio en C.
+        Nicolás Bravo 935, San Carlos, 44460 Guadalajara, Jalisco, México, trata
+        tu información. {config.author} es el responsable de tus datos.
       </p>
 
       <h2>Información que recopilamos</h2>
       <p>
-        Ninguna. La app no tiene cuentas de usuario, no usa servidores propios,
-        no incluye publicidad ni herramientas de analítica o rastreo, y no
-        integra servicios de terceros que recopilen datos.
+        Hasta la versión 2.0, la app no recopila nada. Desde la versión 2.1, la
+        primera vez que la abres te pregunta si quieres compartir reportes de
+        errores y datos de uso. Si no aceptas, tampoco recopila nada. La app
+        funciona igual en los dos casos.
       </p>
+      <p>Si aceptas, se envía lo siguiente:</p>
+      <ul>
+        <li>
+          <strong>Reportes de errores.</strong> Qué falló y en qué parte del
+          código, los pasos que diste en la app antes del error, y cuándo abres
+          y cierras la app. Sirven para encontrar y corregir fallas.
+        </li>
+        <li>
+          <strong>Datos de uso.</strong> Cuándo abres la app, si diste acceso a
+          tus fotos, cuánto tardó la revisión inicial, qué tipo de categoría
+          revisas, si terminas la revisión y si confirmas el borrado. También
+          cuántas fotos hay en tu galería, cuánto pesan, cuántas borras, cuánto
+          espacio liberas en cada limpieza y cuánto llevas liberado en total.
+          Esas cantidades se envían solo como un rango, por ejemplo “menos de
+          5,000” o “de 1 a 5 GB”. Se incluye el país de tu cuenta de App Store,
+          que no es tu ubicación. Sirven para saber qué mejorar y decidir qué
+          funciones ofrecer, incluidas las de pago.
+        </li>
+        <li>
+          <strong>Datos técnicos, con los dos anteriores.</strong> Modelo del
+          iPhone, versión de iOS y de la app, idioma y región configurados,
+          tamaño de pantalla, tipo de conexión, estado del iPhone (como batería
+          y memoria) y un identificador al azar que crea cada servicio para tu
+          instalación. No es tu nombre, tu correo ni tu Apple ID.
+        </li>
+      </ul>
+      <p>
+        La app nunca envía tus fotos o videos, sus nombres, fechas, ubicación o
+        identificadores, ni qué año elegiste revisar. No tiene cuentas de
+        usuario ni publicidad, y no te rastrea en otras apps o sitios.
+      </p>
+
+      <h2>Quién procesa esos datos</h2>
+      <p>
+        Dos servicios los guardan y procesan por encargo nuestro. No los
+        vendemos ni los compartimos con nadie más.
+      </p>
+      <ul>
+        <li>
+          <strong>Sentry</strong> recibe los reportes de errores y los conserva
+          30 días.{' '}
+          <a href='https://sentry.io/privacy/'>
+            Política de privacidad de Sentry
+          </a>
+          .
+        </li>
+        <li>
+          <strong>PostHog</strong> recibe los datos de uso y los conserva hasta
+          2 años.{' '}
+          <a href='https://posthog.com/privacy'>
+            Política de privacidad de PostHog
+          </a>
+          .
+        </li>
+      </ul>
+      <p>
+        Sus servidores están en Estados Unidos. Al recibir cualquier conexión
+        pueden ver tu dirección IP. Los dos están configurados para no guardarla
+        ni calcular tu ubicación con ella.
+      </p>
+
+      <h2>Cómo cambiar de opinión y ejercer tus derechos</h2>
+      <ul>
+        <li>
+          En la app, abre <strong>Más opciones</strong> y apaga{' '}
+          <strong>Reportes de errores</strong>, <strong>Datos de uso</strong> o
+          ambos. Desde ese momento dejan de recopilarse. Lo que ya se había
+          recopilado puede terminar de enviarse.
+        </li>
+        <li>
+          Para acceder a tus datos, corregirlos, cancelarlos u oponerte a su uso
+          (derechos ARCO), escribe a <a href={privacyMailto}>{supportEmail}</a>.
+          Respondemos en un máximo de 20 días hábiles. Como no sabemos quién
+          eres, quizá te pidamos datos para ubicar tu instalación, como el
+          modelo de tu iPhone y cuándo usaste la app.
+        </li>
+      </ul>
 
       <h2>Acceso a tus fotos</h2>
       <p>
@@ -78,33 +154,16 @@ export default function BorronPrivacyPage() {
 
       <h2>Información guardada en tu dispositivo</h2>
       <p>
-        Para funcionar, la app guarda solo en tu iPhone: la lista de fotos que
+        Para funcionar, la app guarda en tu iPhone la lista de fotos que
         decidiste conservar (para no volver a mostrártelas) y el total de
-        espacio que has liberado. La app no envía esta información a ninguna
-        parte, y se elimina de tu iPhone al borrar la app. Si haces copias de
-        seguridad de tu iPhone, Apple puede incluirla en ellas.
-      </p>
-
-      <h2>Con quién compartimos datos</h2>
-      <p>
-        Con nadie. La app no envía datos a su desarrollador ni a terceros, y no
-        los vende.
-      </p>
-
-      <h2>Cómo se protege tu información</h2>
-      <p>
-        Tus fotos se quedan en la app Fotos y lo poco que guarda {appName} vive
-        en el espacio privado que iOS da a cada app. Como nada se envía a un
-        servidor, no existe una copia tuya fuera de tu iPhone y de los respaldos
-        que hagas con Apple.
-      </p>
-
-      <h2>Cuánto se conserva y cómo borrarlo</h2>
-      <p>
-        La lista de fotos conservadas y el total liberado se quedan en tu iPhone
-        mientras tengas la app. Puedes borrar la lista desde la app, o eliminar
-        todo al desinstalarla. No hay cuentas ni datos en servidores que
-        solicitar o borrar.
+        espacio que has liberado. También guarda un índice de tus fotos y
+        videos, con el identificador, el tipo, las fechas y el tamaño de cada
+        uno (para no revisarlos todos cada vez que abres la app), y tu respuesta
+        sobre compartir datos. La lista y el índice no se envían a ninguna
+        parte. El total solo se envía si aceptas compartir datos de uso, y como
+        un rango. Todo se elimina de tu iPhone al borrar la app. Si haces copias
+        de seguridad de tu iPhone, Apple puede incluirlo en ellas, excepto el
+        índice.
       </p>
 
       <h2>Si escribes a soporte</h2>
@@ -121,13 +180,16 @@ export default function BorronPrivacyPage() {
 
       <h2>Menores de edad</h2>
       <p>
-        La app no recopila datos de ninguna persona, incluidos menores de edad.
+        La app no pregunta tu edad ni está dirigida a menores. Si eres menor de
+        edad, pide a tu mamá, papá o tutor que decida contigo si compartir
+        reportes de errores y datos de uso.
       </p>
 
       <h2>Cambios a esta política</h2>
       <p>
         Si esta política cambia, publicaremos la nueva versión en esta página
-        con su fecha de actualización.
+        con su fecha de actualización. Si vamos a recopilar algo nuevo, la app
+        te lo preguntará antes.
       </p>
 
       <h2>Contacto</h2>
